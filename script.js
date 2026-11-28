@@ -1,16 +1,19 @@
 const NAME = 'ismail uygar kaman';
 
 const PROJECTS = [
+  { label: 'f87fw',         href: 'https://github.com/tmtco1/f87fw' },
+  { label: 'f87-tools',     href: 'https://github.com/tmtco1/f87-tools' },
+  { label: 'tmtco VPN',     href: 'https://vpn.tmtco.lol' },
+  { label: 'tboard',        href: 'https://github.com/tmtco1/tboard' },
   { label: 'tmtcopen',   href: 'https://github.com/tmtco1/tmtcopen' },
   { label: 'porsche-posterboard', href: 'https://github.com/tmtco1/porsche-posterboard-wallpaper' },
-  { label: 'EasyEbaExport',  href: 'https://github.com' },
   { label: 'tplayer',       href: 'https://github.com/tmtco1/tplayer' },
 ];
 
 const LINKS = [
   { label: 'github',    href: 'https://github.com/tmtco1' },
   { label: 'instagram',  href: 'https://instagram.com/ismailuyg.ar' },
-  { label: 'twitter/x', href: 'https://twitter.com/@tmtc01' },
+  { label: 'twitter/x', href: 'https://twitter.com/tmtc01' },
   { label: 'telegram', href: 'https://t.me/tmtco1' },
   { label: 'email',     href: 'mailto:ismailuygar10@gmail.com' },
 ];

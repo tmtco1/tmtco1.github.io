@@ -22,7 +22,7 @@ html, body {
   width: min(720px, 94vw);
   height: 100vh;
   margin: 0 auto;
-  padding: 2rem 1rem 5.5rem;
+  padding: 5rem 1rem 5.5rem;
   display: flex; flex-direction: column;
   overflow-y: auto;
 }
@@ -90,3 +90,11 @@ html, body {
 }
 .btn.show { opacity: 1; transform: none; }
 .btn:hover { background: transparent; color: var(--green); }
+
+.signature {
+  position: fixed; top: 1rem; left: 1.25rem;
+  width: clamp(48px, 7vw, 68px);
+  height: auto;
+  pointer-events: none;
+  z-index: 1;
+}
